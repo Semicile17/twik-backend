@@ -37,7 +37,7 @@ A robust Node.js backend API for the Twik chatting application, built with TypeS
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Semicile17/twik-backend
    cd twik-backend
    ```
 
@@ -70,7 +70,7 @@ DB_SSL=true
 JWT_SECRET=your_jwt_secret_key
 
 # AI Configuration
-AI_BOT_ID=your_ai_bot_id
+AI_BOT_ID=your_ai_bot_id  
 GEMINI_API_KEY=your_google_gemini_api_key
 
 # Server
